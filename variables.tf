@@ -59,7 +59,7 @@ EOT
         v.csv_classifier == null || (v.csv_classifier.custom_datatypes == null || (alltrue([for x in v.csv_classifier.custom_datatypes : contains(["BINARY", "BOOLEAN", "DATE", "DECIMAL", "DOUBLE", "FLOAT", "INT", "LONG", "SHORT", "STRING", "TIMESTAMP"], x)])))
       )
     ])
-    error_message = "must be one of: BINARY, BOOLEAN, DATE, DECIMAL, DOUBLE, FLOAT, INT, LONG, SHORT, STRING, TIMESTAMP"
+    error_message = "must be one of: \"BINARY\", \"BOOLEAN\", \"DATE\", \"DECIMAL\", \"DOUBLE\", \"FLOAT\", \"INT\", \"LONG\", \"SHORT\", \"STRING\", \"TIMESTAMP\""
   }
   validation {
     condition = alltrue([
